@@ -1,0 +1,6 @@
+{
+  "name": "changed-files",
+  "version": "0.1.0",
+  "description": "A panel listing the files Claude has changed in this session",
+  "types": "./types/index.d.ts"
+}
